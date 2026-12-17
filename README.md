@@ -6,6 +6,24 @@ Grade 9 developer in West Vancouver, BC. I build local-first developer tools and
 
 ### Featured Projects
 
+#### 🍳 [Cooked](https://gitlab.com/jmm120915/cooked) — *How cooked was your year? A Wrapped for your AI coding agents*
+
+[Website](https://cooked-7752ee.gitlab.io/) · [Source Code](https://gitlab.com/jmm120915/cooked)
+
+[![Cooked Homepage](https://gitlab.com/jmm120915/cooked/-/raw/main/docs/hero.jpg)](https://cooked-7752ee.gitlab.io/)
+
+<img src="https://gitlab.com/jmm120915/cooked/-/raw/main/docs/demo.gif" width="300" alt="Demo: swiping through Cooked slides">
+
+| | | | |
+|---|---|---|---|
+| ![What your agents said most](https://gitlab.com/jmm120915/cooked/-/raw/main/site/img/slide-responses.jpg) | ![Busiest hour](https://gitlab.com/jmm120915/cooked/-/raw/main/site/img/slide-peak-hour.jpg) | ![Most-edited files](https://gitlab.com/jmm120915/cooked/-/raw/main/site/img/slide-files.jpg) | ![The Cooked Meter](https://gitlab.com/jmm120915/cooked/-/raw/main/site/img/slide-cooked-meter.jpg) |
+
+- **Your year as a swipeable deck:** Reads the chat logs Claude Code, Codex, Cursor and friends already keep on your machine — tokens burned, hours per agent, top phrases, a Model of the Year wheel, and the Cooked Meter.
+- **One-line install, no Node needed:** `curl -fsSL https://cooked-7752ee.gitlab.io/run.sh | sh` — scans a year in ~2 seconds.
+- **Closed kitchen:** 100% local, zero logins, nothing uploaded. MIT licensed.
+
+---
+
 #### 🪐 [OmniDevTools](https://gitlab.com/jmm120915/omnidevtools) — *Visual DevTools & 1-click per-file Undo for AI coding agents*
 
 [Source Code](https://gitlab.com/jmm120915/omnidevtools) · [Demo Video](https://gitlab.com/jmm120915/omnidevtools/-/blob/main/site/demo.mp4)
