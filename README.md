@@ -20,9 +20,11 @@ Cooked reads the chat logs that Claude Code, Codex, Cursor and friends already k
 - **One line to install, no Node needed:** `curl -fsSL https://cooked-7752ee.gitlab.io/run.sh | sh` — it scans a full year of logs in about 2 seconds.
 - **Closed kitchen:** no login, no account, no upload. Everything runs on `127.0.0.1`, and Work-Safe mode blurs repo names and quotes before you screenshot.
 
-**Demo:**
+**Inside the app:**
 
-<img src="https://gitlab.com/jmm120915/cooked/-/raw/main/docs/demo.gif" width="320" alt="Demo: swiping through Cooked slides for tokens, hours per agent, top agent phrases, the Model of the Year wheel and the Cooked Meter">
+| | | | |
+|---|---|---|---|
+| ![Slide: what your agents said the most](https://gitlab.com/jmm120915/cooked/-/raw/main/site/img/slide-responses.jpg) | ![Slide: your busiest hour of the day](https://gitlab.com/jmm120915/cooked/-/raw/main/site/img/slide-peak-hour.jpg) | ![Slide: files your agent edited the most](https://gitlab.com/jmm120915/cooked/-/raw/main/site/img/slide-files.jpg) | ![Slide: the Cooked Meter](https://gitlab.com/jmm120915/cooked/-/raw/main/site/img/slide-cooked-meter.jpg) |
 
 ---
 
@@ -36,9 +38,12 @@ Cooked reads the chat logs that Claude Code, Codex, Cursor and friends already k
 
 Chrome DevTools plus a real Undo button for every AI coding agent. See every file diff, tool call and token across Claude Code, Codex CLI, Cursor, Gemini CLI and Antigravity, and undo one broken file in a click. 100% local, zero API keys.
 
-**Demo:**
+**Inside the app:**
 
-<img src="https://gitlab.com/jmm120915/omnidevtools/-/raw/main/assets/demo.gif" width="640" alt="Demo of OmniDevTools">
+| | |
+|---|---|
+| ![Timeline of every agent turn](https://gitlab.com/jmm120915/omnidevtools/-/raw/main/site/shots/timeline.jpg) | ![Subagent tree](https://gitlab.com/jmm120915/omnidevtools/-/raw/main/site/shots/tree.jpg) |
+| ![One-click per-file Undo](https://gitlab.com/jmm120915/omnidevtools/-/raw/main/site/shots/undo.jpg) | ![Memory X-Ray](https://gitlab.com/jmm120915/omnidevtools/-/raw/main/site/shots/memory.jpg) |
 
 ---
 
