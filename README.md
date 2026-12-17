@@ -1,6 +1,4 @@
-### Hey, I'm Jeremy 👋
-
-Grade 9 developer in West Vancouver, BC. Local-first dev tools & WebGL UI.
+**Hey, I'm Jeremy 👋** Grade 9 developer in West Vancouver, BC. Local-first dev tools.
 
 **🍳 [Cooked](https://gitlab.com/jmm120915/cooked) — How cooked was your year? A Wrapped for your AI coding agents**\
 [![Visit cooked-7752ee.gitlab.io](https://img.shields.io/badge/%F0%9F%8C%90%20Visit-cooked--7752ee.gitlab.io-FF4D00?style=for-the-badge&labelColor=141210)](https://cooked-7752ee.gitlab.io/)\
