@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Jeremy's projects: Cooked, OmniDevTools and kinetixUI"
+authors:
+  - alias: "jmm120915"
+    given-names: "Jeremy"
+repository-code: "https://gitlab.com/jmm120915/jmm120915"
+url: "https://cooked-7752ee.gitlab.io"
+license: MIT
+date-released: "2026-12-17"
