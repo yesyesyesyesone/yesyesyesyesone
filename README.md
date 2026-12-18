@@ -1,6 +1,6 @@
-### Hey, I'm Jeremy 👋
+### Hey 👋
 
-Grade 9 developer in West Vancouver, BC. I build local-first developer tools and interactive WebGL UI components in **TypeScript**, **React**, and **GLSL** — fast, open source, and $0 to run.
+I build local-first developer tools and interactive WebGL UI components in **TypeScript**, **React**, and **GLSL** — fast, open source, and $0 to run.
 
 ---
 
