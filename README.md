@@ -4,6 +4,28 @@ I build local-first developer tools and interactive WebGL UI components in **Typ
 
 ---
 
+### 🖥️ [AnyGPU](https://gitlab.com/jmm120915/anygpu) — *Borrow a friend's GPU*
+
+[![🌐 Visit the live website: anygpu-63a660.gitlab.io](https://img.shields.io/badge/%F0%9F%8C%90%20Visit%20the%20live%20website-anygpu--63a660.gitlab.io-76B900?style=for-the-badge&labelColor=141210)](https://anygpu-63a660.gitlab.io/)
+
+🌐 **Website:** [anygpu-63a660.gitlab.io](https://anygpu-63a660.gitlab.io/) · [Source Code](https://gitlab.com/jmm120915/anygpu)
+
+[![AnyGPU: "Borrow a Friend's GPU", with a 3D gaming PC](https://gitlab.com/jmm120915/anygpu/-/raw/main/web/share.jpg)](https://anygpu-63a660.gitlab.io/)
+
+A gaming PC sits idle most of the day. AnyGPU lets your laptop use a friend's for AI chat, Blender renders and Python scripts, or turns a spare computer into an AI server for up to 25 people.
+
+- **Join with a code:** from the app or any browser, even on a phone or Chromebook.
+- **The owner comes first:** everything stops the moment they start a game.
+- **A sandbox on Mac and Linux:** borrowed jobs can't read the owner's files or go online.
+
+**Inside the app:**
+
+| Share your computer | Join from a phone |
+|---|---|
+| ![Four ways to share, and the code to send](https://gitlab.com/jmm120915/anygpu/-/raw/main/web/app-share-dark.webp) | ![Typing a friend's code to connect](https://gitlab.com/jmm120915/anygpu/-/raw/main/web/app-join-dark.webp) |
+
+---
+
 ### 🍳 [Cooked](https://gitlab.com/jmm120915/cooked) — *How cooked was your year? A Wrapped for your AI coding agents*
 
 [![🌐 Visit the live website: cooked-7752ee.gitlab.io](https://img.shields.io/badge/%F0%9F%8C%90%20Visit%20the%20live%20website-cooked--7752ee.gitlab.io-FF4D00?style=for-the-badge&labelColor=141210)](https://cooked-7752ee.gitlab.io/)
@@ -59,4 +81,4 @@ Chrome DevTools plus a real Undo button for every AI coding agent. See every fil
 
 ---
 
-**Tech Stack:** `TypeScript` · `React` · `Next.js` · `Node.js` · `Electron` · `WebGL / GLSL` · `Vitest` · `Git`
+**Tech Stack:** `TypeScript` · `React` · `Next.js` · `Node.js` · `Electron` · `Python` · `WebGL / GLSL` · `Vitest` · `Git`
