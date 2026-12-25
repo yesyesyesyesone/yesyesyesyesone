@@ -1,3 +1,7 @@
+<a href="https://yesyesyesyesone.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/yesyesyesyesone/portfolio/main/preview.jpg"><img src="https://raw.githubusercontent.com/yesyesyesyesone/portfolio/main/intro.webp" width="100%" alt="Four swords drop through my name in ice, then my four apps race around them. Click to open my portfolio."></picture></a>
+
+**See all four apps in my portfolio: [yesyesyesyesone.vercel.app](https://yesyesyesyesone.vercel.app)**
+
 ### Hey 👋
 
 I build local-first developer tools and interactive WebGL UI components in **TypeScript**, **React**, and **GLSL** — fast, open source, and $0 to run.
