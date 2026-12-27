@@ -1,6 +1,6 @@
-<a href="https://yesyesyesyesone.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/yesyesyesyesone/portfolio/main/preview.jpg"><img src="https://raw.githubusercontent.com/yesyesyesyesone/portfolio/main/intro.webp" width="100%" alt="Four swords drop through my name in ice, then my four apps race around them. Click to open my portfolio."></picture></a>
+<a href="https://yesyesyesyesone.github.io/portfolio/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/yesyesyesyesone/portfolio/main/preview.jpg"><img src="https://raw.githubusercontent.com/yesyesyesyesone/portfolio/main/intro.webp" width="100%" alt="An old TV switches on and shows my name. A spine made of small blocks drops through it, and my four apps float around the spine. Click to open my portfolio."></picture></a>
 
-**See all four apps in my portfolio: [yesyesyesyesone.vercel.app](https://yesyesyesyesone.vercel.app)**
+**See all four apps in my portfolio: [yesyesyesyesone.github.io/portfolio](https://yesyesyesyesone.github.io/portfolio/)**
 
 ### Hey 👋
 
